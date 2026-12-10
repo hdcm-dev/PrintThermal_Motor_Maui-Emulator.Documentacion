@@ -12,7 +12,7 @@ Ya revisé los informes y comprobé los anclas clave en la evidencia y en el rep
 ## Hallazgos
 
 - **h1 · procedente.** El primer vínculo dejó `state=12`, pero el RFCOMM venció (`prueba-real.txt:44-47`). Con el CE-2 actual ese vínculo inservible cuenta como éxito, y así entra en la 1.0 un vínculo que no sirve. Endurecer el criterio es barato y se puede volver atrás.
-- **h2 · procedente.** Es la única salida hacia B. Si no se asienta el consumo, el disparador de 2,5 M no puede activarse y la decisión A queda cerrada por omisión. Escribirlo en §4 la mantiene reversible.
+- **h2 · procedente.** Es la única salida hacia B. Si no se asienta el consumo, el disparador de REF-0002 no puede activarse y la decisión A queda cerrada por omisión. Escribirlo en §4 la mantiene reversible.
 - **h3 · procedente.** El riesgo de descartar C por error es bajo: con la misma pila, C es A sin dirección fija. Una salvedad: S6a sale de la prueba corta, que es local y que el ADR excluye como evidencia (ADR:23). §1 tiene que cambiar o hay que publicar la prueba corta.
 - **h4 · procedente.** La topología del contenedor aparte no se probó nunca (las corridas usaron `docker exec`). Si falla, se cae la premisa del espacio de red compartido. Atarla a LAZ-0005 y fijar la versión (emulador 37.2.12, API 37) deja un punto concreto para volver a probar cuando se actualice netsim («may still be evolving»).
 - **h5 · procedente.** Hay código inalcanzable con prueba en verde: el periférico activa SSP (`PerifericoBluetooth.cs:145`). Eso da una confianza falsa. Conviene **declararlo** sin criterio y no borrarlo: borrarlo cuesta caro si la 58HB6 empareja por PIN.

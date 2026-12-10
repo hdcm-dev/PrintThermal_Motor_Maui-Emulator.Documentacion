@@ -24,7 +24,7 @@ La persona no dispone de un emulador de la impresora para sus pruebas: «porque 
 - Que el visor llame a la API, «un punto de testeo y como ejemplo» (I:87), ofrecido con «podes si queres». supuesto: por HTTP, con cliente tipado reutilizable.
 - OpenAPI con la página Scalar, en lugar de Swagger (I:81).
 - Un release en GitHub, o construir el contenedor al vuelo: «fijate el mejor modo» (I:55). supuesto: imagen de versión fija; al vuelo sólo en desarrollo.
-- Un conocimiento en `Ng.IA-Context.Scene` para que otros monten el emulador (I:53).
+- Un conocimiento en `REF-0001` para que otros monten el emulador (I:53).
 
 ## 4. Con qué tecnología
 
@@ -40,7 +40,7 @@ La persona no dispone de un emulador de la impresora para sus pruebas: «porque 
 | Visor frente a la API | la llama por HTTP; cliente tipado reutilizable (supuesto) | I:87 |
 | Release | GitHub; imagen de versión fija; al vuelo sólo en desarrollo (supuesto) | I:55 |
 | Runner | propio, sólo en etiqueta o disparo manual, por ser público (supuesto); la persona pidió «nuestro runner» | I:55 |
-| Conocimiento de montaje | `Ng.IA-Context.Scene`, índice de conocimientos | I:53 |
+| Conocimiento de montaje | `REF-0001`, índice de conocimientos | I:53 |
 | Especificación | librería de impresión que consume la 58HB6 | I:21 |
 
 ## 5. Lo aprendido en la experiencia actual

@@ -1,7 +1,7 @@
 # Idea inicial — emulador de la impresora térmica 58HB6
 
 > Pedidos del Product Owner, literales, fechados y en orden. Canal: chat. Sin interpretación.
-> Repositorio público: lo que identificaba infraestructura se reemplazó por un rol entre corchetes (el pedido 3 es por eso una transcripción redactada: se reemplazó el nombre de un equipo; el original queda fuera del repositorio).
+> Repositorio público: lo que identificaba infraestructura se reemplazó por un rol entre corchetes (el pedido 3 es por eso una transcripción redactada: se reemplazó el nombre de un equipo; el original queda fuera del repositorio). Transcripción declarada (Rules-Decisiones §3), 2026-12-10, migración a IA.CDD 0.16.1: `transcribe: agente` · `canal: repositorio` · `original: PrintThermal_Motor_Maui-Emulator.Private/Testimonios/PROMPTs/SDD/01-Analisis-Idea-Inicial/Idea-Inicial.md sha256: e011b21f5f9938de92d688a7e17fa726469c4d3fa3bdf32d2bd32357630be0b6` · cambio: la ruta al repositorio interno pasa a REF-0001; el resto, palabra por palabra y con las mismas líneas.
 
 ## 1 · 2026-11-26
 
@@ -50,7 +50,7 @@ Seis mensajes seguidos del Product Owner, por chat, en orden (A1 a A6). Literale
 ~~~text
 ok, en ios no podemos emular el bluetooth en ios - no se si el problema es xcode  o que , pero bueno, 
 
-para que lo planifiques, cuando termines el mulador, el montaje del emulador lo podes plasmar en un conocimiento , revisa `/Ng/Ng-IA/Ng.IA-Context.Scene/Knowledges/Index-Knowledge.md` y ve la mejor forma de crear un conocimiento ahí que permita ser llamados por los otros para montar el emulador de forma limpia. 
+para que lo planifiques, cuando termines el mulador, el montaje del emulador lo podes plasmar en un conocimiento , revisa `REF-0001` y ve la mejor forma de crear un conocimiento ahí que permita ser llamados por los otros para montar el emulador de forma limpia. 
 
 podes generar un release del proyecto emulador en github, acodate de usar nuestro runner y usarlo el binario para montar el contenedor o la otra forma es que cuando se necesite el emulador se contruya el contenedor y la aplicación al vuelo, fijate el mejor modo
 ~~~

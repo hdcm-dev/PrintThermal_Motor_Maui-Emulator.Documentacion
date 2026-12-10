@@ -12,11 +12,11 @@
 
 ## 3. Producto y alcance
 
-[F1] Impresora emulada, emparejable desde el emulador de Android, con salida en imagen. [F2] PNG, contenedor aparte, interfaz de pruebas; fallos y calibración, segunda etapa. [F5] La delegación cubre responder y encargarse, no firmar. [F1, F8] API HTTP de tickets (`Idea-Inicial.md:63`); visor Blazor Interactive Server sin usuarios, integrado al servicio de la API (`:69`, `:75`) y que la llama como prueba y ejemplo (`:87`); OpenAPI con página Scalar, en lugar de Swagger (`:81`); release en GitHub o contenedor al vuelo, modo a criterio del agente (`:55`); conocimiento de montaje en `Ng.IA-Context.Scene` (`:53`); iOS sin Bluetooth emulado (`:51`). [F7] «Campo cercano» es sólo «Dispositivos cercanos» de Bluetooth, NFC fuera de alcance; se cubre el emulador de pruebas y Android 17; la medición de la impresora física va en la segunda etapa.
+[F1] Impresora emulada, emparejable desde el emulador de Android, con salida en imagen. [F2] PNG, contenedor aparte, interfaz de pruebas; fallos y calibración, segunda etapa. [F5] La delegación cubre responder y encargarse, no firmar. [F1, F8] API HTTP de tickets (`Idea-Inicial.md:63`); visor Blazor Interactive Server sin usuarios, integrado al servicio de la API (`:69`, `:75`) y que la llama como prueba y ejemplo (`:87`); OpenAPI con página Scalar, en lugar de Swagger (`:81`); release en GitHub o contenedor al vuelo, modo a criterio del agente (`:55`); conocimiento de montaje en `REF-0001` (`:53`); iOS sin Bluetooth emulado (`:51`). [F7] «Campo cercano» es sólo «Dispositivos cercanos» de Bluetooth, NFC fuera de alcance; se cubre el emulador de pruebas y Android 17; la medición de la impresora física va en la segunda etapa.
 
 ## 4. Tecnología
 
-[F1][F2] .NET 10. [F2] Prueba corta con Bumble y después pila Bluetooth propia en C#; si la pila supera 2,5 millones de tokens se vuelve a la persona. [F3] Ruta propuesta: host mínimo propio (HCI, L2CAP, SDP, RFCOMM) sobre el simulador de radio del emulador, con el transporte separado del dibujo del ticket. Prueba corta S0-S8: arranque con captura, alcance HCI, descubrimiento, emparejamiento, conexión serie, integridad de datos, estabilidad de dirección, versión de Android más nueva y cliente mínimo en .NET. Corte: si fallan el descubrimiento o el emparejamiento, el medio no sirve. Costo estimado (NO VERIFICADO): 0,4 a 0,8 millones de tokens. Propuestas del agente para A1, que la persona aprueba en la ronda 02: release con imagen de contenedor de versión fija; compilar al vuelo sólo para desarrollo; runner propio sólo en etiqueta o disparo manual, por ser repositorio público. Un cliente HTTP tipado y reutilizable para el visor es supuesto del agente (decisión técnica, diferida a la siembra).
+[F1][F2] .NET 10. [F2] Prueba corta con Bumble y después pila Bluetooth propia en C#; si la pila supera REF-0002 (presupuesto de tokens) se vuelve a la persona. [F3] Ruta propuesta: host mínimo propio (HCI, L2CAP, SDP, RFCOMM) sobre el simulador de radio del emulador, con el transporte separado del dibujo del ticket. Prueba corta S0-S8: arranque con captura, alcance HCI, descubrimiento, emparejamiento, conexión serie, integridad de datos, estabilidad de dirección, versión de Android más nueva y cliente mínimo en .NET. Corte: si fallan el descubrimiento o el emparejamiento, el medio no sirve. Costo estimado (NO VERIFICADO): 0,4 a 0,8 millones de tokens. Propuestas del agente para A1, que la persona aprueba en la ronda 02: release con imagen de contenedor de versión fija; compilar al vuelo sólo para desarrollo; runner propio sólo en etiqueta o disparo manual, por ser repositorio público. Un cliente HTTP tipado y reutilizable para el visor es supuesto del agente (decisión técnica, diferida a la siembra).
 
 ## 5. Reglas y datos conocidos
 
@@ -52,7 +52,7 @@
 | D-08 | Medición de la impresora física en la segunda etapa, a cargo del agente | vigente | persona (F7) |
 | D-09 | API HTTP de tickets; visor Blazor Interactive Server sin usuarios, integrado a la API; Scalar | vigente | persona (F1, F8) |
 | D-10 | Release con imagen de versión fija; al vuelo sólo en desarrollo; runner propio sólo en etiqueta o disparo manual | propuesta | agente; la persona la aprueba en la ronda 02 |
-| D-11 | Conocimiento de montaje del emulador en `Ng.IA-Context.Scene` | vigente | persona (F1, F8) |
+| D-11 | Conocimiento de montaje del emulador en `REF-0001` | vigente | persona (F1, F8) |
 
 ## 9. Riesgos
 

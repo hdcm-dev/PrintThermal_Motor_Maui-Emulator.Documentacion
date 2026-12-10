@@ -5,7 +5,7 @@ Leí el contrato y los cuatro informes, y comprobé algunas anclas en las fuente
 **Pregunta:** ¿corregir cuesta menos que el daño de no hacerlo?
 
 **Anclas que comprobé.**
-- R:15 dice «si supera 2,5 millones de tokens, se vuelve a la persona con la alternativa de dejar Bumble como puente» (`Respuestas-A-Preguntas.md:15`).
+- R:15 dice «si supera REF-0002 (presupuesto de tokens), se vuelve a la persona con la alternativa de dejar Bumble como puente» (`Respuestas-A-Preguntas.md:15`).
 - El primer vínculo quedó en «AUTHENTICATING» y su RFCOMM venció por tiempo (`prueba-real.txt:44-47`).
 - Hay un `CIERRE … bytes=65536` sin `SENT` (`prueba-real.txt:190`).
 - El periférico activa SSP (`PerifericoBluetooth.cs:145`).
@@ -31,7 +31,7 @@ Leí el contrato y los cuatro informes, y comprobé algunas anclas en las fuente
 | # | Dictamen | Razón desde costo-beneficio |
 |---|---|---|
 | h1 | procedente | Cuesta una cláusula en CE-2. Sin ella, CE-2 da «vinculada» con un RFCOMM inservible, que pasó 1 de 2 veces. |
-| h2 | procedente | Asentar el consumo cuesta una línea por parcela. Sin eso, el umbral firmado de 2,5 M se cruza sin que nadie lo vea: el techo estimado coincide con el umbral y faltan dos parcelas de pila. |
+| h2 | procedente | Asentar el consumo cuesta una línea por parcela. Sin eso, el umbral firmado de REF-0002 se cruza sin que nadie lo vea: el techo estimado coincide con el umbral y faltan dos parcelas de pila. |
 | h3 | procedente | Cuesta una línea en el ADR. Sin ella, C parece abierta («no evaluado») y se reabre la discusión. Salvedad: S6a sale de la prueba corta no publicada, así que el sustento tiene que quedar citado. |
 | h4 | procedente | LAZ-0005 ya existe, y atar el ADR a ella y a una versión cuesta dos líneas. Sin eso, el ADR promete una topología que nunca se midió, y al actualizar el emulador nadie sabe que hay que repetir la prueba real. |
 | h5 | procedente | Declararlo cuesta una línea. Sin eso, una prueba unitaria en verde aparenta cubrir el PIN heredado, que con SSP activo es código muerto y que la segunda etapa necesita saber. |

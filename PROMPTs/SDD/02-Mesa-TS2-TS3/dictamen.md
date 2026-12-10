@@ -31,7 +31,7 @@
 | ID | Hallazgo | Jurado | Qué se hizo |
 |---|---|---|---|
 | h1 | CE-2 se mide como «vinculada y primer RFCOMM íntegro sin reemparejar» | procedente 5/5 | La medida de CE-2 la firmó la persona (visión): va a la Review con LAZ-0011. La evidencia de PAR-PTE-03 ya cumple la medida endurecida con la segunda dirección |
-| h2 | El disparador firmado de R:15 (más de 2,5 M tokens vuelve a la persona con B) va en §4 y el consumo se asienta | procedente 5/5 | En el texto propuesto (§4 de este dictamen); el consumo de PAR-PTE-03 queda NO VERIFICADO en su cierre |
+| h2 | El disparador firmado de R:15 (más de REF-0002 (presupuesto de tokens) vuelve a la persona con B) va en §4 y el consumo se asienta | procedente 5/5 | En el texto propuesto (§4 de este dictamen); el consumo de PAR-PTE-03 queda NO VERIFICADO en su cierre |
 | h3 | C se descarta por S6a | procedente 5/5 | En el texto propuesto |
 | h4 | El contenedor aparte queda atado a LAZ-0005 y el ADR declara para qué versión vale | procedente 5/5 | En el texto propuesto |
 | h5 | El camino del PIN heredado no se recorre con SSP activo y se declara sin criterio | procedente 5/5 | En el texto propuesto y en el cierre de la parcela |
@@ -45,7 +45,7 @@ Para el lote de K2 de la Review de SPR-01. ADR-0004 tiene `gobierno: humano`: lo
 
 > **§3 Decisión.** A: transporte Bluetooth Classic propio en C# sobre el gRPC de netsim (`PacketStreamer/StreamPackets`), con dirección fija en `ChipInfo.chip.address` (netsim la toma en orden invertido, prueba corta S6b).
 >
-> - B (puente con Bumble) no la elige la mesa: es la alternativa firmada (R:15). Se activa si la pila supera 2,5 M tokens, y entonces vuelve a la persona.
+> - B (puente con Bumble) no la elige la mesa: es la alternativa firmada (R:15). Se activa si la pila supera REF-0002 (presupuesto de tokens), y entonces vuelve a la persona.
 > - C (HCI por el puerto TCP de netsim) está dominada: con la misma pila, la dirección no queda fija y el vínculo se rompe (S6a).
 > - TS-2: para la 1.0 se acepta el emparejamiento SSP con consentimiento sobre netsim (clave sin autenticar, tipo 4). El caso a reproducir depende de los permisos de Android, no del emparejamiento. La fidelidad frente a la 58HB6 real (método SSP o PIN heredado, diálogo, tipo de clave, registro SDP) se mide en la segunda etapa (intake §6, PA-3, TS-4).
 > - Sustento: PAR-PTE-03 (`ade3907`), con descubrimiento 3 de 3, SHA-256 igual 10 de 10 y reconexión sin reemparejar 2 de 2, y la prueba corta.
@@ -54,7 +54,7 @@ Para el lote de K2 de la Review de SPR-01. ADR-0004 tiene `gobierno: humano`: lo
 > **§4 Consecuencias.**
 >
 > - Vuelve a la persona, con B como alternativa, si se cumple cualquiera de estas condiciones:
->   - el consumo asentado de la pila supera 2,5 M tokens; las parcelas de la pila asientan su consumo;
+>   - el consumo asentado de la pila supera REF-0002 (presupuesto de tokens); las parcelas de la pila asientan su consumo;
 >   - falla la prueba real sobre la versión declarada;
 >   - el contenedor aparte no funciona (LAZ-0005).
 > - El camino del PIN heredado no se recorre con SSP activo en los dos lados, y RootCanal no valida el PIN: no tiene criterio en el medio emulado.

@@ -21,7 +21,7 @@ Quien prueba la impresión en el emulador de Android, en local o en pruebas de e
 
 ## 4. Producto imaginado
 
-Una impresora 58HB6 emulada según especificaciones, que el emulador de Android descubre y empareja (I:15), y que entrega la imagen del ticket (I:21) en PNG (R:12), con interfaz para pruebas automáticas (R:14). Se accede a la imagen por una API HTTP de tickets (I:63) con OpenAPI y página Scalar (I:81), y por un visor web sin usuarios, integrado al servicio de la API (I:69, I:75), que la llama por HTTP como punto de prueba y ejemplo (I:87). «Campo cercano» es sólo «Dispositivos cercanos» de Bluetooth (Q:17, Q:31). Se publica en un release de GitHub, con imagen de contenedor de versión fija (Q2:16), y deja un conocimiento de montaje en `Ng.IA-Context.Scene` (I:53, I:55).
+Una impresora 58HB6 emulada según especificaciones, que el emulador de Android descubre y empareja (I:15), y que entrega la imagen del ticket (I:21) en PNG (R:12), con interfaz para pruebas automáticas (R:14). Se accede a la imagen por una API HTTP de tickets (I:63) con OpenAPI y página Scalar (I:81), y por un visor web sin usuarios, integrado al servicio de la API (I:69, I:75), que la llama por HTTP como punto de prueba y ejemplo (I:87). «Campo cercano» es sólo «Dispositivos cercanos» de Bluetooth (Q:17, Q:31). Se publica en un release de GitHub, con imagen de contenedor de versión fija (Q2:16), y deja un conocimiento de montaje en REF-0001 (I:53, I:55).
 
 ## 5. Objetivo de esta etapa
 
@@ -47,7 +47,7 @@ Verificar con la prueba corta S0-S8 que el medio emulado permite descubrir, empa
 
 ## 8. Tecnología
 
-.NET 10 (I:21). Contenedor aparte unido a la red del contenedor del emulador (R:13, X:10). Bluetooth Classic, RFCOMM, perfil de puerto serie (X:7). Pila propia en C# después de la prueba corta; sobre 2,5 millones de tokens se vuelve a la persona (R:15). Licencia MIT (R:11). API HTTP con OpenAPI y página Scalar (I:81); visor Blazor Interactive Server sin usuarios, en el mismo servicio (I:69, I:75). Release en GitHub con imagen de contenedor de versión fija; compilar al vuelo sólo para desarrollar el emulador (Q2:16, I:55). Compilación en runners de GitHub únicamente, sin runner propio, por ser repositorio público (Q2:18). API de tickets y visor sin autenticación, publicados sólo en la red del contenedor de pruebas; uso en pruebas internas y en la scene para reproducir casos (Q2:20). Cliente HTTP tipado y reutilizable para el visor: supuesto del agente, a decidir en la siembra.
+.NET 10 (I:21). Contenedor aparte unido a la red del contenedor del emulador (R:13, X:10). Bluetooth Classic, RFCOMM, perfil de puerto serie (X:7). Pila propia en C# después de la prueba corta; sobre REF-0002 (presupuesto de tokens) se vuelve a la persona (R:15). Licencia MIT (R:11). API HTTP con OpenAPI y página Scalar (I:81); visor Blazor Interactive Server sin usuarios, en el mismo servicio (I:69, I:75). Release en GitHub con imagen de contenedor de versión fija; compilar al vuelo sólo para desarrollar el emulador (Q2:16, I:55). Compilación en runners de GitHub únicamente, sin runner propio, por ser repositorio público (Q2:18). API de tickets y visor sin autenticación, publicados sólo en la red del contenedor de pruebas; uso en pruebas internas y en la scene para reproducir casos (Q2:20). Cliente HTTP tipado y reutilizable para el visor: supuesto del agente, a decidir en la siembra.
 
 ## 9. Criterios de éxito
 

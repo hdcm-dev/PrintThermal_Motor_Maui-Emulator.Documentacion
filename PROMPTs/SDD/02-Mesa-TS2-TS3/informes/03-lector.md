@@ -15,7 +15,7 @@
 | H7 | C | El emparejamiento pide un toque humano en el diálogo de consentimiento (`prueba-real.txt:52`). El intake pide una «interfaz para pruebas automáticas» (`intake.md:24`). → ¿Quién confirma el diálogo en una prueba de extremo a extremo? |
 | H8 | E2 | El PIN «0000» está programado (`OpcionesPeriferico.cs:17`) y lo prueba `ElPinHeredadoSeContestaConElDeLaImpresora` contra un controlador falso, pero RootCanal «se recibe y se ignora» (`Medios-Y-Factibilidad.md:58`). → ¿Ese camino cuenta como requisito o es código que no se puede verificar de punta a punta? |
 | H9 | E2 | El ADR no dice con qué versión se midió (emulador 37.2.12, API 37; `prueba-real.txt:7`). Tampoco registra la restricción «sin pings de HTTP/2» (`TransporteNetsim.cs:26`; `prueba-real.txt:146-148`), aunque la fuente advierte que netsim «may still be evolving» (`ADR-0004…md:22`). → Si actualizo el emulador, ¿qué miro primero? |
-| H10 | E1 | `grep -rn "tokens\|2,5 millones" cdd/` da una sola línea, `ADR-0004…md:21`. → No hay medición del consumo, así que nadie puede saber si se cruzó el umbral para volver a la persona. |
+| H10 | E1 | `grep -rn "tokens\|<REF-0002>" cdd/` da una sola línea, `ADR-0004…md:21`. → No hay medición del consumo, así que nadie puede saber si se cruzó el umbral para volver a la persona. |
 | H11 | E1 | El contrato (§3) muestra `5952ba9` como punta de la rama. Hoy `git log --oneline -1` da `9054249 PAR-PTE-03: cierre (borrador)…`. Y `parcela.md:85` ya dice «D1 (K2) la decidió una mesa de otro contexto» mientras esta mesa sigue sesionando. → ¿Qué commit se está juzgando? ¿D1 está decidida o no? |
 | H12 | E1 | En rojo hubo 13 pruebas nuevas (`rojo.txt:2`, `Failed: 13`); en verde hay 16 (`pruebas.txt:1`). El cierre explica sólo una de las agregadas (`parcela.md:84`). Las otras dos, `HciNetsimTests.*` (el transporte gRPC, D2), no aparecen en rojo. → ¿Faltó el rojo de esas dos? |
 | H13 | E2 / C | ADR-0004 tiene `rutas: []` (`ADR-0004…md:6`): el lector no sabe qué código gobierna. Las trazas están sólo en las REQ-HIS. Si un ADR con `gobierno: humano` puede declarar rutas: NO VERIFICADO (la norma es privada). |
@@ -52,7 +52,7 @@ Para que un tercero trabaje con A, el ADR tiene que nombrar:
 > - Dónde corre el periférico: abierto en LAZ-0005, se mide en PAR-PTE-05.
 > - El diálogo de consentimiento necesita un toque a tiempo. Un vínculo trabado en «AUTHENTICATING» se recupera olvidando el equipo en Android o cambiando la dirección. La confirmación automática en pruebas de extremo a extremo queda pendiente.
 > - Riesgos del intake §10 sin cambio: fidelidad sin calibrar y emparejamiento emulado distinto del real.
-> - Consumo frente al umbral de 2,5 M de tokens: sin medir.
+> - Consumo frente al umbral de REF-0002 (presupuesto de tokens): sin medir.
 
 ## Lo que revisé y está bien
 

@@ -10,11 +10,11 @@ Alcance: leí el contrato, ADR-0004, el intake 1.2, R:15, el Integrador, la prue
 ## Ataques a P1 (TS-3)
 
 - **R1 · E2. B no es una opción cerrada: es el plan alternativo ya firmado.**
-  - R:15 dice: «Si supera 2,5 millones de tokens, se vuelve a la persona con la alternativa de dejar Bumble como puente» (`Respuestas-A-Preguntas.md:15`).
-  - El Integrador lo acota a la pila: «si la pila supera 2,5 millones de tokens se vuelve a la persona» (`Documento-Integrador.md:19`).
+  - R:15 dice: «Si supera REF-0002 (presupuesto de tokens), se vuelve a la persona con la alternativa de dejar Bumble como puente» (`Respuestas-A-Preguntas.md:15`).
+  - El Integrador lo acota a la pila: «si la pila supera REF-0002 (presupuesto de tokens) se vuelve a la persona» (`Documento-Integrador.md:19`).
   - Por eso no es cierto que elegir B sea un L4 que cambia la tecnología (`01-requisitos.md:7`). Tampoco que sea sólo un choque con §6 (`03-lector.md` H3, `02-verificacion.md` V2). Lo correcto: la mesa no puede elegir B, pero el disparador de B existe, está firmado y no figura en ningún §4 propuesto como camino hacia B.
 - **R2 · E3. Contraejemplo construido sobre el presupuesto.**
-  - La estimación de la pila (a) es de 1,5 a 2,5 M tokens (`Medios…md:94`). Su techo coincide con el umbral.
+  - La estimación de la pila (a) tiene su techo en REF-0002 (`Medios…md:94`). Su techo coincide con el umbral.
   - La pila no terminó: el host se conecta en PAR-PTE-04 (`parcela.md:30`, D6) y el contenedor aparte se mide en PAR-PTE-05 (`parcela.md:23`, LAZ-0005).
   - No hay ningún consumo registrado: el único registro de «tokens» en `cdd/` es `ADR-0004…md:21`. Lo confirmé por búsqueda; coincide con 01 y 02.
   - Con la estimación en la mitad alta del rango y dos parcelas más de pila, se cruza el umbral sin que nadie lo vea. Hoy la mesa no puede afirmar ni que A está dentro del presupuesto ni que lo superó. A queda **condicional**, y la condición tiene que ir escrita.
@@ -57,7 +57,7 @@ Alcance: leí el contrato, ADR-0004, el intake 1.2, R:15, el Integrador, la prue
 
 > **§3 Decisión.**
 > - **TS-3:** A, transporte propio en C# sobre el gRPC de netsim, con dirección fija en `ChipInfo`.
->   - B es el plan alternativo firmado (R:15): no lo elige la mesa; se activa si la pila supera 2,5 M tokens, y entonces vuelve a la persona.
+>   - B es el plan alternativo firmado (R:15): no lo elige la mesa; se activa si la pila supera REF-0002 (presupuesto de tokens), y entonces vuelve a la persona.
 >   - C está dominada: con la misma pila, por HCI TCP la dirección no es fija (S6a).
 > - **TS-2:** se acepta para la 1.0 el emparejamiento SSP con consentimiento sobre netsim (clave sin autenticar). El caso a reproducir depende de los permisos, no del emparejamiento (Q, ronda 01). La fidelidad frente a la 58HB6 (método, diálogo, clave y SDP) se mide en la segunda etapa (intake §6, TS-4).
 > - **Sustento:** la evidencia de PAR-PTE-03 en el commit `<punta tras el rebase>` y la prueba corta, publicada con este ADR.
@@ -65,7 +65,7 @@ Alcance: leí el contrato, ADR-0004, el intake 1.2, R:15, el Integrador, la prue
 >
 > **§4 Consecuencias.**
 > - Vuelve a la persona, con B como alternativa, si se cumple cualquiera de estas condiciones:
->   - el consumo registrado de la pila supera 2,5 M tokens; las parcelas de pila asientan su consumo;
+>   - el consumo registrado de la pila supera REF-0002 (presupuesto de tokens); las parcelas de pila asientan su consumo;
 >   - falla la prueba real sobre la versión declarada;
 >   - falla el contenedor aparte (LAZ-0005).
 > - CE-2 se mide como «vinculada y primer RFCOMM íntegro sin reemparejar».

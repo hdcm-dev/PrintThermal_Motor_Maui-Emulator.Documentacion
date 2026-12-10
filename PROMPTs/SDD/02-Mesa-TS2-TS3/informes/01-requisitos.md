@@ -31,7 +31,7 @@ Alcance: ADR-0004, intake 1.2, prueba corta, Medios §2-§3, PAR-PTE-03 (parcela
    Hoy el sustento publicado es la evidencia de PAR-PTE-03.
 7. **E2 · Hay una transferencia sin declarar.** `prueba-real.txt:190` registra `CIERRE conexion=1 bytes=65536` con un hash que no aparece en ningún `SENT` ni en ningún `IGUAL`. No consta si fue un calentamiento o un intento descartado. Además, la agrupación del contrato, «3 ticket 1 IGUAL», junta los 5 envíos con los 2 reinicios: son 12 líneas `IGUAL` (E1: `grep -c`).
 8. **E2 · CE-3 se cumple como está escrito, pero no de punta a punta.** Los 5 tickets son el mismo archivo sintético, con el mismo SHA (`prueba-real.txt:98-119`), y «NO es salida real de la librería» (`Prueba-Corta.md:22`). La app usada es la Java mínima, no MotorDsl (`Prueba-Corta.md:11`).
-9. **E2 · El presupuesto no se puede verificar.** El intake fija «sobre 2,5 millones de tokens se vuelve a la persona» (`intake.md:50`). No hay registro de consumo en `cdd/`: `grep tokens` sólo devuelve ADR:21 (E1).
+9. **E2 · El presupuesto no se puede verificar.** El intake fija «sobre REF-0002 (presupuesto de tokens) se vuelve a la persona» (`intake.md:50`). No hay registro de consumo en `cdd/`: `grep tokens` sólo devuelve ADR:21 (E1).
 10. **E2 · El orden está invertido.** DEC-001 convoca la mesa «antes de la primera parcela de la épica» (`DEC.md:7`), y PAR-PTE-03 ya está `cerrada`. Hay que asentarlo como desvío en la decisión.
 11. **E2 · El cierre afirma de más.** `parcela.md` (en `9054249`) dice «D1 (K2) la decidió una mesa» y cita `evidencia/2026-11-27-auditoria.md`. Ese archivo no existe: en `evidencia/` hay 5 archivos, sin auditoría (E1: `ls`).
 12. **E2 · La versión de netsim no está fijada.** El ADR cita «may still be evolving» (ADR:22) y sólo se probó `emulator` 37.2.12 / API 37 (`prueba-real.txt:7`). La decisión no declara para qué versión vale.
@@ -41,7 +41,7 @@ Alcance: ADR-0004, intake 1.2, prueba corta, Medios §2-§3, PAR-PTE-03 (parcela
 - Fijar el commit juzgado y corregir el cierre de la parcela (hallazgos 11 y 1).
 - Declarar o explicar la transferencia sin `SENT` (hallazgo 7).
 - Reformular CE-2 y REQ-02 en términos medibles (hallazgos 1-3).
-- Asentar el consumo de tokens frente al umbral de 2,5 M (hallazgo 9).
+- Asentar el consumo de tokens frente al umbral de REF-0002 (hallazgo 9).
 - Elegir una lectura del contenedor, o dejarla atada a LAZ-0005 con un efecto si falla (hallazgo 5).
 
 ## P3 · Texto propuesto (ADR-0004 §3 y §4)

@@ -5,7 +5,7 @@
 ## 1) Votos
 
 - **P1 (TS-3) = A.** Es la dirección firmada: «Pila propia en C# después de la prueba corta» (`intake.md:50`). También cumple la regla fijada de antemano en Medios («S2-S5 bien y S8 bien = seguir con (a)»), y la condición de reemplazo de ADR:33 no se disparó.
-  - B no la puede elegir la mesa: «Bumble sólo en la prueba corta» (`intake.md:32`). Pero es el plan alternativo firmado en R:15 («si supera 2,5 millones de tokens, se vuelve a la persona con la alternativa de dejar Bumble como puente»; abierto y confirmado). Elegirla hoy reabriría esa restricción firmada; dejarla como disparador no reabre nada.
+  - B no la puede elegir la mesa: «Bumble sólo en la prueba corta» (`intake.md:32`). Pero es el plan alternativo firmado en R:15 («si supera REF-0002 (presupuesto de tokens), se vuelve a la persona con la alternativa de dejar Bumble como puente»; abierto y confirmado). Elegirla hoy reabriría esa restricción firmada; dejarla como disparador no reabre nada.
 - **P2 (TS-2) = A.** PA-3 y TS-4 ya están respondidas por el PO: la medición de la 58HB6 real va en la segunda etapa (`intake.md:35,76-77`). B reabriría esas dos respuestas firmadas.
 
 ## 2) Hallazgos

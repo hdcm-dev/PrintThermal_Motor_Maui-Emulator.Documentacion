@@ -2,10 +2,10 @@
 
 | Campo | Valor |
 |---|---|
-| versión | 1.2 |
-| estado | aprobado |
-| fecha | 2026-11-27 |
-| framework de destino | IA.CDD 0.15.8 (`b609a2a`) |
+| versión | 1.3 |
+| estado | borrador |
+| fecha | 2026-12-10 |
+| framework de destino | IA.CDD 0.16.1 (`5fbbade`) |
 
 ## 1. Procedencia
 
@@ -109,7 +109,9 @@ PA-6 quedó respondida: producto en .NET 10 (I:21).
 
 ## 14. Aprobación
 
-`aprobado: Fernando 2026-11-27 versión: 1.2 sha256: 86b40e98947511c1d7c4c260f7b944b104e3f85748ddcd46e52ef2e0ca80e442 testimonio: PROMPTs/00-Fase-Previa/01-Relevamiento/OUTPUTs/03-respuestas.md`
+Pendiente de la firma del PO de PrintThermal_Motor_Maui-Emulator.
+
+La versión 1.2 la firmó el PO de PrintThermal_Motor_Maui-Emulator el 2026-11-27, con sha256 `86b40e98947511c1d7c4c260f7b944b104e3f85748ddcd46e52ef2e0ca80e442` y testimonio `PROMPTs/00-Fase-Previa/01-Relevamiento/OUTPUTs/03-respuestas.md`.
 
 ## 15. Control de cambios
 
@@ -118,3 +120,4 @@ PA-6 quedó respondida: producto en .NET 10 (I:21).
 | 1.0 | 2026-11-27 | Creación desde el integrador 1.0 | — |
 | 1.1 | 2026-11-27 | Ronda 01 respondida (PA-1, PA-2, PA-3, TS-1, TS-4) y pedido 7 (API, visor, Scalar, release, conocimiento); TS-5 a TS-7 abiertas; texto cerrado para la K3 | — |
 | 1.2 | 2026-11-27 | Ronda 02 respondida (P2 a P5): release con imagen de versión fija, sólo runners de GitHub, API sin autenticación en la red de pruebas, mantenedora la sesión del emulador; TS-5 a TS-7 y PA-5 respondidas; todas las TS-n se conservan; texto cerrado para la K3 de la ronda 03 | — |
+| 1.3 | 2026-12-10 | Migración a IA.CDD 0.16.1 (07-Migrar §11, devolución 0001 del PO): el intake pasa a `PROMPTs/00-Fase-Previa/03-Normalizado/Intake.md` y su copia, a `CDD/Intake.md` del principal; el repositorio interno de §4 pasa a REF-0001 y el presupuesto de tokens de §8 a REF-0002, en `PrintThermal_Motor_Maui-Emulator.Private`; §14, del nombre al rol; framework de destino IA.CDD 0.16.1; sin cambio de sentido; texto cerrado para la firma del PO | — |

@@ -4,13 +4,13 @@ Invocación: «Leer y ejecutar» este archivo. Pasos según `CDD/Templates/fase-
 
 ## Objetivo
 
-Dejar `PROMPTs/intake.md`, de quince secciones, aprobado por K3.
+Dejar `PROMPTs/00-Fase-Previa/03-Normalizado/Intake.md`, de quince secciones, aprobado por K3.
 
 ## Entradas y salidas
 
 | Entra | Sale |
 |---|---|
-| `../02-Integrador/Documento-Integrador.md` | `PROMPTs/intake.md` |
+| `../02-Integrador/Documento-Integrador.md` | `PROMPTs/00-Fase-Previa/03-Normalizado/Intake.md` (copia en `CDD/Intake.md` del principal) |
 
 ## Pasos
 
